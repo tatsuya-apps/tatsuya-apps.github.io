@@ -143489,5 +143489,82 @@
 9648
 ],
 "how": "exact"
-}
+},
+"Films|Insidious: Out of the Further": {
+"tmdb": 1291595,
+"media": "movie",
+"lang": "en",
+"title": "Insidious: Out of the Further",
+"poster": "/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg",
+"genres": [
+27,
+53
+],
+"how": "exact"
+},
+"Films|Obsession": {
+"tmdb": 1339713,
+"media": "movie",
+"lang": "en",
+"title": "オブセッション 災愛",
+"poster": "/vJIRyV24YoZcF79EdmddbX6MlQP.jpg",
+"genres": [
+27,
+53
+],
+"how": "exact"
+},
+"Films|Steps": {
+"tmdb": 1595124,
+"media": "movie",
+"lang": "en",
+"title": "リリスとシンデレラのおとぎの王国",
+"poster": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+"genres": [
+16,
+10751,
+35,
+12,
+14
+],
+"how": "exact"
+},
+"TV|Countdown To Murder": {
+"tmdb": 74352,
+"media": "tv",
+"lang": "en",
+"title": "Countdown to Murder",
+"poster": "/fYh7cEs8bGbCWP2Aichaeevi10D.jpg",
+"genres": [
+99,
+80
+],
+"how": "exact"
+},
+"TV|The Law of Beasts": {
+"tmdb": 332839,
+"media": "tv",
+"lang": "pl",
+"title": "Prawo bestii",
+"poster": "/9anIbazZJUteF9FLvdSsISJcNNq.jpg",
+"genres": [
+80,
+18
+],
+"how": "exact"
+},
+"Films|Christmas On The Ranch": {
+"tmdb": 1374847,
+"media": "movie",
+"lang": "en",
+"title": "Christmas on the Ranch",
+"poster": "/rEHNtqsreine1bQ0Di3feYzgQHS.jpg",
+"genres": [
+10749,
+18
+],
+"how": "exact"
+},
+"TV|Mike Ward: Modest": null,
+"Films|A Cherry Pie Christmas": null
 }
