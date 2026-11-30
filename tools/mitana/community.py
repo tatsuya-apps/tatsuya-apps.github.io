@@ -36,6 +36,7 @@ CONTAINER = "iCloud.com.tatsuya.Mitana"
 MIN = 5          # これより少ない人数は出さない
 RECENT_WEEKS = 4
 TOP = 30
+JST = datetime.timezone(datetime.timedelta(hours=9))
 
 
 class CloudKitError(Exception):
@@ -211,7 +212,7 @@ def main():
     if len(sys.argv) != 2:
         sys.exit(__doc__)
     ck = CloudKit(os.environ["CK_KEY_ID"], os.environ["CK_KEY"], os.environ.get("CK_ENV", "production"))
-    today = datetime.date.today()
+    today = datetime.datetime.now(JST).date()   # 日本の日付（GitHub の時計は世界標準時で、朝5時はまだ前の日）
     snapshot = os.environ.get("SNAPSHOT", os.path.join(os.path.dirname(os.path.abspath(__file__)), "community_snapshot.json"))
     try:
         works, picks, how = load_records(ck, snapshot, today)
@@ -229,7 +230,7 @@ def main():
     data = {"updated": today.isoformat(), "min": MIN, "regions": regions}
     with open(sys.argv[1], "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
-    print(f"記録 {len(works)} 件・比べた結果 {len(picks)} 件 → 出した作品 {len(regions['ALL']['works'])}")
+    print(f"記録 {len(works)} 件・比べた結果 {len(picks)} 件 → 出した作品 {len(regions['ALL']['works'])}（{today.isoformat()} 日本時間）")
 
 
 if __name__ == "__main__":
