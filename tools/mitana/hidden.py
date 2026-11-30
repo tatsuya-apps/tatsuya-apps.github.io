@@ -39,6 +39,10 @@ TMDB はグラビアや AV 女優の映像の多くに「成人向け」の印�
     "ov-kw"：札「softcore」「sexy」「erotic movie」「pink film」が付き、評価の数が OV_MAX_VOTES 未満の映画・シリーズ
              （韓国の IPTV 向けのエロ映画など。「お嬢さん」「エマニエル夫人」など評価の多い作品は残す）
     ※「eroticism」「erotic」「sexploitation」「sex comedy」は普通の作品（フィフティ・シェイズ・無職転生・着せ恋）にも付くので使わない
+ 5. 韓国の札の無いエロ映画（2026-12-01 本人「出演者からたどる方法を試して」）
+    "ov-ko"：4. で隠した韓国の映画の出演者（上から3人）のうち、韓国の出演作の半分以上が隠した作品の人を「成人向けの出演者」とし、
+             その人たちの韓国の映画で、評価30未満・ジャンルが無いかドラマ・ロマンス・コメディだけ・韓国の区分が全体/12/15でない物。
+             1人からしか見つからない物は、制作会社が無いときだけ（普通の映画が混ざるのを防ぐ。「Penny Pinchers」「Red Carpet」など）
 出力：mitana/data/hidden.json（サイトで誰でも見られるので、題名・人の名前は入れない。2026-11-24 本人と決めた）
   {"updated": "2026-11-24", "count": 123, "items": {"movie-123": {"r": "kw"}}}
   増えた・減った番号は GitHub の変更の記録（毎日の差分）で分かる
@@ -125,7 +129,8 @@ def names_of(d, extra=""):
 
 
 def overseas(add):
-    """4. 海外の成人向け。add(媒体, 番号, 題名, 理由)"""
+    """4. 海外の成人向け。add(媒体, 番号, 題名, 理由)。隠した韓国の映画の番号を返す（5. の種）"""
+    korean = set()
     for media in ("movie", "tv"):
         for kind, q in [("ov-viva", {"with_companies": OV_COMPANY})] + [("ov-kw", {"with_keywords": k}) for k in OV_KEYWORDS]:
             page = 1
@@ -136,9 +141,53 @@ def overseas(add):
                 for r in d["results"]:
                     if kind == "ov-viva" or r.get("vote_count", 0) < OV_MAX_VOTES:
                         add(media, r["id"], r.get("title") or r.get("name") or "", kind)
+                        if media == "movie" and r.get("original_language") == "ko":
+                            korean.add(r["id"])
                 if page >= min(d.get("total_pages", 1), 500):
                     break
                 page += 1
+    return korean
+
+
+KO_WEAK = {18, 10749, 35}           # ドラマ・ロマンス・コメディ
+KO_SAFE = {"ALL", "12", "15"}       # 韓国の区分で普通の作品
+KO_MAX_VOTES = 30
+
+
+def korean_people(seeds, hidden_keys, add):
+    """5. 韓国の札の無いエロ映画を出演者からたどる"""
+    def cast(mid):
+        return (get(f"movie/{mid}/credits") or {}).get("cast", [])[:3]
+    people = set()
+    with ThreadPoolExecutor(8) as ex:
+        for cs in ex.map(cast, sorted(seeds)):
+            people |= {p["id"] for p in cs}
+
+    def credits(pid):
+        return pid, (get(f"person/{pid}/movie_credits") or {}).get("cast", [])
+    found = {}
+    with ThreadPoolExecutor(8) as ex:
+        for pid, cs in ex.map(credits, sorted(people)):
+            ko = [c for c in cs if c.get("original_language") == "ko"]
+            if not ko or sum(f"movie-{c['id']}" in hidden_keys for c in ko) * 2 < len(ko):
+                continue
+            for c in ko:
+                g = set(c.get("genre_ids") or [])
+                if f"movie-{c['id']}" in hidden_keys or c.get("vote_count", 0) >= KO_MAX_VOTES or (g and not g <= KO_WEAK):
+                    continue
+                found.setdefault(c["id"], {"t": c.get("title") or "", "by": set()})["by"].add(pid)
+
+    def detail(mid):
+        d = get(f"movie/{mid}", append_to_response="release_dates") or {}
+        kr = {x.get("certification") for c in d.get("release_dates", {}).get("results", []) if c.get("iso_3166_1") == "KR"
+              for x in c.get("release_dates", []) if x.get("certification")}
+        return mid, bool(d.get("production_companies")), kr
+    with ThreadPoolExecutor(8) as ex:
+        for mid, has_co, kr in ex.map(detail, sorted(found)):
+            f = found[mid]
+            if kr & KO_SAFE or (len(f["by"]) < 2 and has_co):
+                continue
+            add("movie", mid, f["t"], "ov-ko")
 
 
 def main():
@@ -333,7 +382,9 @@ def main():
         key = f"{media}-{mid}"
         if key not in keep and key not in items:
             items[key] = {"t": title, "r": reason}
-    overseas(add_any)
+    korean = overseas(add_any)
+    # 5. 韓国の札の無いエロ映画（出演者から）
+    korean_people(korean, set(items), add_any)
 
     ordered = sorted(items.items(), key=lambda kv: (kv[0].split("-")[0], int(kv[0].split("-")[1])))
     data = {"updated": datetime.date.today().isoformat(), "count": len(items),
