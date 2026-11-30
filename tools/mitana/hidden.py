@@ -34,6 +34,11 @@ TMDB はグラビアや AV 女優の映像の多くに「成人向け」の印�
     ※ 言葉は題名と同じく小さい字をそろえてから比べる（そろえないと「ショー」「セックス」が当たらなかった）
     出演者は tools/mitana/jp_nogenre_cache.json に覚え、次からは新しい作品だけ調べる（人の名前が入るので公開のリポジトリには入れず、GitHub のキャッシュに置く）
 
+ 4. 海外の成人向け（2026-12-01 本人「海外のものも出ないように」。海外版 1.1 は英語の題名で、日本語の題名の絞り込みが効かない）
+    "ov-viva"：フィリピンの Vivamax（会社 149142）の作品すべて（成人向けに近い映画を大量に作る。人気の上位を占めていた）
+    "ov-kw"：札「softcore」「sexy」「erotic movie」「pink film」が付き、評価の数が OV_MAX_VOTES 未満の映画・シリーズ
+             （韓国の IPTV 向けのエロ映画など。「お嬢さん」「エマニエル夫人」など評価の多い作品は残す）
+    ※「eroticism」「erotic」「sexploitation」「sex comedy」は普通の作品（フィフティ・シェイズ・無職転生・着せ恋）にも付くので使わない
 出力：mitana/data/hidden.json（サイトで誰でも見られるので、題名・人の名前は入れない。2026-11-24 本人と決めた）
   {"updated": "2026-11-24", "count": 123, "items": {"movie-123": {"r": "kw"}}}
   増えた・減った番号は GitHub の変更の記録（毎日の差分）で分かる
@@ -64,6 +69,9 @@ MUSIC_WORDS = ["limited", "anniversary", "gig", "party", "video", "blu-ray", "�
                "巡業", "ショータイム", "フェスタ", "祭り", "セレクション", "selection", "ネタ", "ライブ", "ツアー", "コンサート", "公演", "舞台",
                "one-man", "ワンマン", "ディナーショー", "dinner", "show", "ショー", "イベント", "event", "限定盤", "生産", "単独", "箱舟",
                "concert", "recital", "リサイタル", "武道館", "musical", "ミュージカル", "歌", "song"]
+OV_KEYWORDS = {155477: "softcore", 321739: "sexy", 190370: "erotic movie", 159551: "pink film"}
+OV_COMPANY = 149142   # Vivamax
+OV_MAX_VOTES = 50
 SMALL = str.maketrans("ぁぃぅぇぉゃゅょっゎァィゥェォャュョッヮ", "あいうえおやゆよつわアイウエオヤユヨツワ")
 
 
@@ -114,6 +122,23 @@ def names_of(d, extra=""):
     names = {norm(extra), norm(d.get("name"))}
     names |= {norm(a) for a in d.get("also_known_as", []) if any("぀" <= ch <= "鿿" for ch in a)}
     return {n for n in names if len(n) >= 2}
+
+
+def overseas(add):
+    """4. 海外の成人向け。add(媒体, 番号, 題名, 理由)"""
+    for media in ("movie", "tv"):
+        for kind, q in [("ov-viva", {"with_companies": OV_COMPANY})] + [("ov-kw", {"with_keywords": k}) for k in OV_KEYWORDS]:
+            page = 1
+            while True:
+                d = get(f"discover/{media}", include_adult="false", page=page, **q)
+                if not d:
+                    break
+                for r in d["results"]:
+                    if kind == "ov-viva" or r.get("vote_count", 0) < OV_MAX_VOTES:
+                        add(media, r["id"], r.get("title") or r.get("name") or "", kind)
+                if page >= min(d.get("total_pages", 1), 500):
+                    break
+                page += 1
 
 
 def main():
@@ -303,7 +328,14 @@ def main():
                 add(mid, title, "jp-name")
                 break
 
-    ordered = sorted(items.items(), key=lambda kv: int(kv[0].split("-")[1]))
+    # 4. 海外の成人向け
+    def add_any(media, mid, title, reason):
+        key = f"{media}-{mid}"
+        if key not in keep and key not in items:
+            items[key] = {"t": title, "r": reason}
+    overseas(add_any)
+
+    ordered = sorted(items.items(), key=lambda kv: (kv[0].split("-")[0], int(kv[0].split("-")[1])))
     data = {"updated": datetime.date.today().isoformat(), "count": len(items),
             "items": {k: {"r": v["r"].split(":")[0]} for k, v in ordered}}
     with open(sys.argv[1], "w", encoding="utf-8") as f:
