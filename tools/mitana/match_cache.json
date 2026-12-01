@@ -143566,5 +143566,232 @@
 "how": "exact"
 },
 "TV|Mike Ward: Modest": null,
-"Films|A Cherry Pie Christmas": null
+"Films|A Cherry Pie Christmas": null,
+"Films|Higuma!! The Killer Bear": {
+"tmdb": 1559125,
+"media": "movie",
+"lang": "ja",
+"title": "ヒグマ!!",
+"poster": "/tS4a25k00z6Oesl8VPpmpy0Pgat.jpg",
+"genres": [
+27,
+80
+],
+"how": "exact"
+},
+"Films|I Am KIRISHIMA": {
+"tmdb": 1442021,
+"media": "movie",
+"lang": "ja",
+"title": "「桐島です」",
+"poster": "/qKvg0cGY6nj7HDaNJvqyFJVZpAI.jpg",
+"genres": [
+18
+],
+"how": "exact"
+},
+"Films|I Don't Know You,": {
+"tmdb": 1628081,
+"media": "movie",
+"lang": "ja",
+"title": "私はあなたを知らない、",
+"poster": "/jd9sau5w1fEZG6bFvzdHKhrpQOg.jpg",
+"genres": [
+18
+],
+"how": "exact"
+},
+"Films|The Final Piece": {
+"tmdb": 1418217,
+"media": "movie",
+"lang": "ja",
+"title": "盤上の向日葵",
+"poster": "/4tNBc0VX40IjoK7VHqSsFdupiQI.jpg",
+"genres": [
+18,
+9648,
+28
+],
+"how": "exact"
+},
+"Films|The Mosquito Bowl": {
+"tmdb": 1458300,
+"media": "movie",
+"lang": "en",
+"title": "モスキートボウル",
+"poster": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+"genres": [
+10752,
+18
+],
+"how": "exact"
+},
+"TV|Bones of Steel": {
+"tmdb": 104033,
+"media": "tv",
+"lang": "ja",
+"title": "鉄の骨",
+"poster": "/z5OJCrHxw41cRQGfqYRv6mT3o20.jpg",
+"genres": [
+18,
+80
+],
+"how": "exact"
+},
+"TV|Fool Night": {
+"tmdb": 326247,
+"media": "tv",
+"lang": "ja",
+"title": "フールナイト",
+"poster": "/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
+"genres": [
+16,
+18,
+10765,
+9648
+],
+"how": "exact"
+},
+"TV|Picturelogue ～Escape From Oogiri Labyrinth～": {
+"tmdb": 343634,
+"media": "tv",
+"lang": "ja",
+"title": "ピクチャログ ー ESCAPE from 大喜利 LABYRINTH ー",
+"poster": "/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
+"genres": [
+10764,
+35
+],
+"how": "exact"
+},
+"Films|All for Christmas": {
+"tmdb": 1599329,
+"media": "movie",
+"lang": "en",
+"title": "All for Christmas",
+"poster": "/h0IsIi6QxeFfsobZHABfyP3krHV.jpg",
+"genres": [
+10749,
+35
+],
+"how": "exact"
+},
+"Films|Primetime Preacher$": {
+"tmdb": 1791730,
+"media": "movie",
+"lang": "en",
+"title": "Primetime Preacher$",
+"poster": "/pnMVyfJevpBCpElzKglYb8pD3hf.jpg",
+"genres": [
+99
+],
+"how": "exact"
+},
+"Films|Rob Lowe: The Outsider": {
+"tmdb": 1802703,
+"media": "movie",
+"lang": "en",
+"title": "Rob Lowe: The Outsider",
+"poster": "/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
+"genres": [
+99
+],
+"how": "exact"
+},
+"Films|The Hunchback, Soul of Paris": {
+"tmdb": 1480665,
+"media": "movie",
+"lang": "fr",
+"title": "Quasimodo, l'âme de Paris",
+"poster": "/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
+"genres": [
+18
+],
+"how": "exact"
+},
+"TV|Nate Bargatze: Good For Nathan": null,
+"TV|Salish's 12 Games of Christmas": {
+"tmdb": 341600,
+"media": "tv",
+"lang": "en",
+"title": "Salish's 12 Games of Christmas",
+"poster": "/qDasTvECXJIDtfTG45s7caEKYGG.jpg",
+"genres": [
+10764
+],
+"how": "exact"
+},
+"TV|The Altruists": {
+"tmdb": 308007,
+"media": "tv",
+"lang": "en",
+"title": "アルトリスト",
+"poster": "/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
+"genres": [
+80,
+18
+],
+"how": "exact"
+},
+"TV|The Trials of Karen Read": {
+"tmdb": 340615,
+"media": "tv",
+"lang": "en",
+"title": "The Trials of Karen Read",
+"poster": "/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+"genres": [
+80,
+99,
+18
+],
+"how": "exact"
+},
+"Films|Tyson Fury": {
+"tmdb": 1811599,
+"media": "movie",
+"lang": "en",
+"title": "Tyson Fury",
+"poster": "/wAffyCmjFZOI3uvmVvpg7Lz8Yn5.jpg",
+"genres": [
+99,
+18
+],
+"how": "exact"
+},
+"Films|Drishyam: The Conclusion": {
+"tmdb": 1269325,
+"media": "movie",
+"lang": "hi",
+"title": "दृश्यम: आखिरी हिस्सा",
+"poster": "/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+"genres": [
+80,
+53
+],
+"how": "exact"
+},
+"Films|Flight Risk": {
+"tmdb": 1126166,
+"media": "movie",
+"lang": "en",
+"title": "フライト・リスク",
+"poster": "/eCEiUCS47NI48PwFcFa36kanPoK.jpg",
+"genres": [
+28,
+53
+],
+"how": "exact"
+},
+"Films|Michael": {
+"tmdb": 936075,
+"media": "movie",
+"lang": "en",
+"title": "Michael／マイケル",
+"poster": "/A23qVaLfdpfQlJ9VS1vvP5m5UfS.jpg",
+"genres": [
+10402,
+18
+],
+"how": "exact"
+}
 }
