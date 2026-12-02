@@ -21,6 +21,7 @@
 
 出力：
 {"updated": "2026-11-24", "min": 5,
+ "count": {"people": 参加した人, "records": 記録の数, "picks": どっちが好き？の数},   ← 全体だけ（2026-12-02）
  "regions": {"ALL": {...}, "JP": {...}},   ← 国ごと（App Store の国）と全部
    各地域：
    "works": {"movie-123": {"n": 人数, "watched": 12, "watching": 3, "want": 20, "dropped": 1,
@@ -93,7 +94,10 @@ class CloudKit:
             for r in res.get("records", []):
                 if "serverErrorCode" in r or "recordName" not in r:
                     continue
-                out[r["recordName"]] = {k: v.get("value") for k, v in r.get("fields", {}).items()}
+                rec = {k: v.get("value") for k, v in r.get("fields", {}).items()}
+                # 送った人の印（CloudKit の作った人の番号）。人数を数えるだけで、外には出さない（2026-12-02）
+                rec["_by"] = (r.get("created") or {}).get("userRecordName")
+                out[r["recordName"]] = rec
             marker = res.get("continuationMarker")
             if not marker:
                 return out
@@ -117,6 +121,8 @@ def load_records(ck, path, today):
         full_reason = "日曜（消えた記録を外す）"
     elif (today - datetime.date.fromisoformat(snap.get("full", "2000-01-01"))).days >= 7:
         full_reason = "全部読んでから7日以上"
+    elif any("_by" not in r for r in list(snap["works"].values()) + list(snap["picks"].values())):
+        full_reason = "人数を数える印が無い（2026-12-02 から数える）"
     if not full_reason:
         since = snap["synced"] - 6 * 3600 * 1000   # 6時間さかのぼって読む（時計のずれ・遅れて入る記録の分）
         try:
@@ -227,10 +233,15 @@ def main():
         reg = count_region([r for r in works if r.get("country") == c], [p for p in picks if p.get("country") == c], recent)
         if reg["works"] or reg["picks"]:
             regions[c] = reg
-    data = {"updated": today.isoformat(), "min": MIN, "regions": regions}
+    # 全体の数（2026-12-02 本人「このデータも iCloud に記載するように」。Mac が毎朝読んで Vault の「ミタヨ みんなのデータ 記録」に書く）
+    # 人数は全体の1つの数だけ（作品ごと・国ごとには出さない）
+    people = {r.get("_by") for r in works + picks if r.get("_by")}
+    data = {"updated": today.isoformat(), "min": MIN,
+            "count": {"people": len(people), "records": len(works), "picks": len(picks)},
+            "regions": regions}
     with open(sys.argv[1], "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
-    print(f"記録 {len(works)} 件・比べた結果 {len(picks)} 件 → 出した作品 {len(regions['ALL']['works'])}（{today.isoformat()} 日本時間）")
+    print(f"参加 {len(people)} 人・記録 {len(works)} 件・比べた結果 {len(picks)} 件 → 出した作品 {len(regions['ALL']['works'])}（{today.isoformat()} 日本時間）")
 
 
 if __name__ == "__main__":
