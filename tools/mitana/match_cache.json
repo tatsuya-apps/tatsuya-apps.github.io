@@ -143793,5 +143793,124 @@
 18
 ],
 "how": "exact"
+},
+"Films|#Iwilltellyouthetruth": {
+"tmdb": 1423008,
+"media": "movie",
+"lang": "ja",
+"title": "#真相をお話しします",
+"poster": "/bUVMr0HONoScZ6IicVK3Wyi4OmP.jpg",
+"genres": [
+9648
+],
+"how": "exact"
+},
+"Films|Badboys -the Movie-": {
+"tmdb": 1482240,
+"media": "movie",
+"lang": "ja",
+"title": "BADBOYS -THE MOVIE-",
+"poster": "/sYQsD8w2uANFKy0vQYxg2SFGOjL.jpg",
+"genres": [
+12
+],
+"how": "exact"
+},
+"Films|My Crazy Feminist Girlfriend": {
+"tmdb": 1591961,
+"media": "movie",
+"lang": "ja",
+"title": "僕の狂ったフェミ彼女",
+"poster": "/skIMvDKu43EQ6NcV6KXCClPllG7.jpg",
+"genres": [
+10749,
+35
+],
+"how": "exact"
+},
+"Films|Stolen Identity Final Hacking Game": {
+"tmdb": 1248698,
+"media": "movie",
+"lang": "ja",
+"title": "スマホを落としただけなのに ～最終章～ ファイナル ハッキング ゲーム",
+"poster": "/bPUqhG4OXosNKMg5siqaSEGDXQE.jpg",
+"genres": [
+9648,
+53,
+80
+],
+"how": "exact"
+},
+"TV|HONEY TRAP": {
+"tmdb": 344318,
+"media": "tv",
+"lang": "ja",
+"title": "ハニートラップ",
+"poster": "/vhH8lY3BTCt8r4QhsfIZSmGIct2.jpg",
+"genres": [
+10764
+],
+"how": "exact"
+},
+"Films|In a Holidaze": {
+"tmdb": 1588626,
+"media": "movie",
+"lang": "en",
+"title": "In a Holidaze",
+"poster": "/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+"genres": [
+10749,
+35,
+14
+],
+"how": "exact"
+},
+"TV|CoComelon Lane: Let's Sing": null,
+"TV|Collect & Praise": {
+"tmdb": 340862,
+"media": "tv",
+"lang": "en",
+"title": "Collect & Praise",
+"poster": "/xUoJkZ4zNYdMD8XrAAnSnTKYTv3.jpg",
+"genres": [
+35
+],
+"how": "exact"
+},
+"TV|Pride and Prejudice": {
+"tmdb": 1457,
+"media": "tv",
+"lang": "en",
+"title": "高慢と偏見",
+"poster": "/7od3Mob2qu5lL1l5RsdV6xuEquw.jpg",
+"genres": [
+18
+],
+"how": "exact"
+},
+"TV|Trinity": {
+"tmdb": 294607,
+"media": "tv",
+"lang": "en",
+"title": "トリニティ",
+"poster": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+"genres": [
+10768,
+18,
+80
+],
+"how": "exact"
+},
+"TV|World War II: Behind Enemy Lines": {
+"tmdb": 343798,
+"media": "tv",
+"lang": "en",
+"title": "World War II: Behind Enemy Lines",
+"poster": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
+"genres": [
+99,
+10768
+],
+"how": "exact"
 }
 }
