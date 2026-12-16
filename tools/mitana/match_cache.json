@@ -143912,5 +143912,106 @@
 10768
 ],
 "how": "exact"
+},
+"Films|Bad Day": {
+"tmdb": 1515392,
+"media": "movie",
+"lang": "en",
+"title": "バッド・デイ",
+"poster": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+"genres": [
+35
+],
+"how": "exact"
+},
+"Films|Himeanole": {
+"tmdb": 394448,
+"media": "movie",
+"lang": "ja",
+"title": "ヒメアノ～ル",
+"poster": "/gPxELHu6pigRe2Ebvo8QaB7qkne.jpg",
+"genres": [
+9648,
+18
+],
+"how": "exact"
+},
+"Films|The Back of Shadow": null,
+"TV|COUNTDOWN CONCERT 2025-2026 STARTO to MOVE": null,
+"TV|Mashle: Magic and Muscles": {
+"tmdb": 204832,
+"media": "tv",
+"lang": "ja",
+"title": "マッシュル-MASHLE-",
+"poster": "/9rvbqwoEis7SZjbfiIYjzE2uWz3.jpg",
+"genres": [
+16,
+35,
+10759,
+10765
+],
+"how": "exact"
+},
+"TV|SixTONES MILESixTONES (STADIUM)": null,
+"Films|The Secret Life of Bees": {
+"tmdb": 12837,
+"media": "movie",
+"lang": "en",
+"title": "リリィ、はちみつ色の秘密",
+"poster": "/m1LGEeoYfc6crbfG8WmTKg9SVqL.jpg",
+"genres": [
+10751,
+12,
+18
+],
+"how": "exact"
+},
+"TV|The Murder of JonBenét Ramsey": {
+"tmdb": 270596,
+"media": "tv",
+"lang": "en",
+"title": "ジョンベネ殺人事件",
+"poster": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+"genres": [
+18,
+80
+],
+"how": "exact"
+},
+"TV|The Nightmare Neighbour Next Door": {
+"tmdb": 74587,
+"media": "tv",
+"lang": "en",
+"title": "The Nightmare Neighbour Next Door",
+"poster": "/tc198bnkD47E108gLDEh4oNzWnz.jpg",
+"genres": [
+99,
+10764
+],
+"how": "exact"
+},
+"Films|Edge of Winter": {
+"tmdb": 402446,
+"media": "movie",
+"lang": "en",
+"title": "ウィンターストーム 雪山の悪夢",
+"poster": "/mgvdyOJV1Xv6XzhENFphtyW9XVV.jpg",
+"genres": [
+18,
+53
+],
+"how": "exact"
+},
+"TV|Gabby’s Dollhouse: Makers and Bakers Holiday": {
+"tmdb": 336605,
+"media": "tv",
+"lang": "en",
+"title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+"poster": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+"genres": [
+10764,
+10762
+],
+"how": "exact"
 }
 }
