@@ -10,6 +10,8 @@ name: mitana-data
 on:
   schedule:
     - cron: "0 20 * * *" # 毎日 日本時間 5:00
+    # 2026-12-19 Netflix の発表が日本時間の水曜5時より遅い週がある（12/16）→ 水曜は 9・12・15時にも（UTC の水曜 0・3・6時）
+    - cron: "0 0,3,6 * * 3"
   workflow_dispatch:
 
 permissions:
