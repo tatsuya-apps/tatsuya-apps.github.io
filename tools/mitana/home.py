@@ -17,7 +17,7 @@ TMDB の鍵は環境変数だけ（ファイルに書かない）
 import datetime, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 KEY = os.environ["TMDB_KEY"]
-HOME_REGIONS = ["JP", "US", "GB", "CA", "AU"]
+HOME_REGIONS = ["JP", "US", "GB", "CA", "AU", "IN"]  # IN は 2026-12-21
 JP_PROVIDERS = [8, 9, 84, 337, 15, 1884, 2683, 350]  # Netflix・Prime Video・U-NEXT・Disney+・Hulu・ABEMA・FOD・Apple TV+（views.py と同じ）
 TOP_PROVIDERS = 12      # ほかの国は TMDB の表示の順で上から
 JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
