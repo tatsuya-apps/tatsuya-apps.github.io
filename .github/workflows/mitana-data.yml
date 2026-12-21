@@ -40,7 +40,7 @@ jobs:
           curl -sSfL -o "$RUNNER_TEMP/countries.tsv" https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv
           python3 -I tools/mitana/netflix_jp.py "$RUNNER_TEMP/countries.tsv" mitana/data/netflix-jp.json --if-new
           # 海外版（2026-11-28）：英語の国も同じ形で
-          for c in us gb ca au in sg ph my nz ie; do  # in・sg・ph・my・nz・ie は 2026-12-21
+          for c in us gb ca au in sg ph my nz ie nl se dk fi no ae za il; do  # in 以降は 2026-12-21
             python3 -I tools/mitana/netflix_jp.py "$RUNNER_TEMP/countries.tsv" mitana/data/netflix-$c.json --if-new --country=$c
           done
 
