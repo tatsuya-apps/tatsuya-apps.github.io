@@ -144013,5 +144013,549 @@
 10762
 ],
 "how": "exact"
+},
+"Films|418": {
+"tmdb": 1606527,
+"media": "movie",
+"lang": "te",
+"title": "418",
+"poster": "/1UUwomcPXFMLW3JT9JNFjQAGkKk.jpg",
+"genres": [
+27,
+53
+],
+"how": "exact"
+},
+"Films|Bouma": {
+"tmdb": 1733518,
+"media": "movie",
+"lang": "ml",
+"title": "ഭൗമ",
+"poster": "/l526Yk6NJeEhxSx9dmRMPOwt3tT.jpg",
+"genres": [
+9648,
+53
+],
+"how": "exact"
+},
+"Films|DNK": {
+"tmdb": 1641520,
+"media": "movie",
+"lang": "te",
+"title": "డీఎన్‌కే",
+"poster": "/ycduYExZfOc2baqjNT3pUf90sQu.jpg",
+"genres": [
+35,
+80
+],
+"how": "exact"
+},
+"Films|Haiku": {
+"tmdb": 754499,
+"media": "movie",
+"lang": "ja",
+"title": "Haiku",
+"poster": "/uHEgGM6EKZK9MYNMyGqinzjR8aQ.jpg",
+"genres": [
+18
+],
+"how": "exact"
+},
+"Films|Hanuman Ansh": {
+"tmdb": 1709391,
+"media": "movie",
+"lang": "hi",
+"title": "हनुमान अंश",
+"poster": "/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg",
+"genres": [
+10751,
+18
+],
+"how": "exact"
+},
+"Films|John Doe": {
+"tmdb": 1655020,
+"media": "movie",
+"lang": "ta",
+"title": "ஜான் டோ",
+"poster": "/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
+"genres": [
+28,
+9648,
+53
+],
+"how": "exact"
+},
+"Films|Prahaar - The Nikam Story": {
+"tmdb": 1081010,
+"media": "movie",
+"lang": "hi",
+"title": "प्रहार: दी अनटोल्ड स्टोरी ऑफ़ उज्ज्वल निकम",
+"poster": "/wTrBTNfHHmpPwiB9rpn0tGbSW1m.jpg",
+"genres": [
+80,
+18
+],
+"how": "fuzzy"
+},
+"Films|Scene": {
+"tmdb": 972457,
+"media": "movie",
+"lang": "en",
+"title": "Scene",
+"poster": "/2TkwNdubnVAgNfqO5ufwg11nxVe.jpg",
+"genres": [
+99,
+10402
+],
+"how": "exact"
+},
+"Films|Spider-Man: Brand New Day": {
+"tmdb": 969681,
+"media": "movie",
+"lang": "en",
+"title": "スパイダーマン：ブランド・ニュー・デイ",
+"poster": "/hvbs76wGMZYqJSvaRps5jDzHUhN.jpg",
+"genres": [
+878,
+28,
+12
+],
+"how": "exact"
+},
+"Films|Ādarsha Kutumbam House No: 47-AK47": {
+"tmdb": 1496785,
+"media": "movie",
+"lang": "te",
+"title": "Aadarsha Kutumbam House No 47 - AK47",
+"poster": "/4xyzmQj2SrocgWVlV1aCxeyCDsz.jpg",
+"genres": [
+10751,
+35,
+28
+],
+"how": "fuzzy"
+},
+"TV|Bloodlines": {
+"tmdb": 105482,
+"media": "tv",
+"lang": "en",
+"title": "Bloodlines",
+"poster": "/4ODzYfpZAuimxGAGOAEtlob4pDc.jpg",
+"genres": [
+80,
+18
+],
+"how": "exact"
+},
+"TV|Chaalchitra: The Sacred Frame": null,
+"TV|Manglik": null,
+"TV|O Saathi Re: The Shape of Desire": {
+"tmdb": 281722,
+"media": "tv",
+"lang": "hi",
+"title": "ओ साथी रे",
+"poster": "/q78xp8RCNfotnRUWPCG4PcJ7Onl.jpg",
+"genres": [
+18
+],
+"how": "fuzzy"
+},
+"TV|Raat Abhi Baaki Hain 1": null,
+"Films|Sihir Tanah Kubur": {
+"tmdb": 1706004,
+"media": "movie",
+"lang": "id",
+"title": "Sihir Tanah Kubur",
+"poster": "/n2Xmauiiu3rzNaToB2GMQZ6WG4J.jpg",
+"genres": [
+27,
+53
+],
+"how": "exact"
+},
+"Films|Urban Legends: Bloody Mary": {
+"tmdb": 10292,
+"media": "movie",
+"lang": "en",
+"title": "ルール 封印された都市伝説",
+"poster": "/Avlo5JZOBXWx4oymtkXfCaomV5Y.jpg",
+"genres": [
+27,
+9648
+],
+"how": "exact"
+},
+"Films|V": {
+"tmdb": 683342,
+"media": "movie",
+"lang": "te",
+"title": "V",
+"poster": "/qFPu7C23VqLhQXb4F2pW0t9HnSL.jpg",
+"genres": [
+28,
+53,
+80
+],
+"how": "exact"
+},
+"TV|Gift": {
+"tmdb": 314647,
+"media": "tv",
+"lang": "ja",
+"title": "GIFT",
+"poster": "/5bjdruO6jpKc4xz1PQjZudwxvYA.jpg",
+"genres": [
+18
+],
+"how": "exact"
+},
+"TV|Tantara": {
+"tmdb": 256726,
+"media": "tv",
+"lang": "ko",
+"title": "タンタラの詩",
+"poster": "/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+"genres": [
+18
+],
+"how": "exact"
+},
+"Films|HB2ME": {
+"tmdb": 1737129,
+"media": "movie",
+"lang": "tl",
+"title": "HB2Me",
+"poster": "/3V52qsWdwqL7pvxS5aXv2RSg2sW.jpg",
+"genres": [
+35,
+28
+],
+"how": "exact"
+},
+"Films|Life After You": {
+"tmdb": 1745759,
+"media": "movie",
+"lang": "tl",
+"title": "Life After You",
+"poster": "/9fqCmsSFdQEdB8CmQgcJrYiq3Cp.jpg",
+"genres": [
+18
+],
+"how": "exact"
+},
+"Films|Ngayong Nandito Ka": {
+"tmdb": 174821,
+"media": "movie",
+"lang": "tl",
+"title": "Ngayong Nandito Ka",
+"poster": "/dUfUdPniPUuS7YBOWuFAoXCKRAb.jpg",
+"genres": [
+18,
+10749
+],
+"how": "exact"
+},
+"Films|Saving Cherry": {
+"tmdb": 1730388,
+"media": "movie",
+"lang": "tl",
+"title": "Saving Cherry",
+"poster": "/k4aWME5kKV3jwUBVj53Zi01zfLs.jpg",
+"genres": [
+35
+],
+"how": "exact"
+},
+"TV|A Filipino Christmas": null,
+"Films|Cek Khodam": {
+"tmdb": 1322532,
+"media": "movie",
+"lang": "id",
+"title": "Cek Khodam",
+"poster": "/o2aUDzJxXJOGxfCyKF6oawHBf2d.jpg",
+"genres": [
+35,
+27
+],
+"how": "exact"
+},
+"Films|Children of Heaven": {
+"tmdb": 21334,
+"media": "movie",
+"lang": "fa",
+"title": "運動靴と赤い金魚",
+"poster": "/lMXGRG5vlXOzNv3QRA3CTy5DT5q.jpg",
+"genres": [
+18,
+10751
+],
+"how": "exact"
+},
+"Films|Secrets": {
+"tmdb": 223150,
+"media": "movie",
+"lang": "en",
+"title": "シークレット",
+"poster": "/uXspJS7sXWRl8NYGgYzqm1BCOH.jpg",
+"genres": [
+18
+],
+"how": "exact"
+},
+"TV|Andai Tiada Dia": {
+"tmdb": 275589,
+"media": "tv",
+"lang": "ms",
+"title": "Andai Tiada Dia",
+"poster": "/jPzAErCxGSLjakC9xW1GLo1LzFT.jpg",
+"genres": [
+18
+],
+"how": "exact"
+},
+"TV|KHUN:SA - Che Khun Che Nisa": null,
+"TV|Papa Pipi": {
+"tmdb": 103902,
+"media": "tv",
+"lang": "ms",
+"title": "Papa Pipi",
+"poster": "/l3eWvAnCBhyXbqSXfLr34zaqrp4.jpg",
+"genres": [
+16,
+35,
+10751,
+10762
+],
+"how": "exact"
+},
+"TV|Sugar Baby": {
+"tmdb": 306917,
+"media": "tv",
+"lang": "id",
+"title": "Sugar Baby",
+"poster": "/nFm8YJxbAeyKdiZgtNL9q0je6yW.jpg",
+"genres": [
+35,
+18
+],
+"how": "exact"
+},
+"Films|A Very English Christmas": {
+"tmdb": 1161980,
+"media": "movie",
+"lang": "en",
+"title": "A Very English Christmas",
+"poster": "/gZVGCg9RWTev6whA430Ehwvm0h0.jpg",
+"genres": [
+10770,
+35,
+10749
+],
+"how": "exact"
+},
+"Films|Willy Wonka & the Chocolate Factory": {
+"tmdb": 252,
+"media": "movie",
+"lang": "en",
+"title": "夢のチョコレート工場",
+"poster": "/kHod89Wjr28wisPf7ZTh0qUTsv6.jpg",
+"genres": [
+10751,
+14,
+35
+],
+"how": "exact"
+},
+"Films|De Club van Sinterklaas en de Race Tegen de Klok": null,
+"Films|De film van Rutger, Thomas & Paco": {
+"tmdb": 1494468,
+"media": "movie",
+"lang": "nl",
+"title": "De film van Rutger, Thomas & Paco",
+"poster": "/aZbLJ5E4Dtd5vZhQYNuY9QgDa1I.jpg",
+"genres": [
+35,
+10751
+],
+"how": "exact"
+},
+"Films|De film van Rutger, Thomas & Paco 2": {
+"tmdb": 1689716,
+"media": "movie",
+"lang": "nl",
+"title": "De film van Rutger, Thomas & Paco 2",
+"poster": "/42oyxDii5KgNfODXsYacFUAvdmG.jpg",
+"genres": [
+10751
+],
+"how": "exact"
+},
+"Films|Permafrost": {
+"tmdb": 1625106,
+"media": "movie",
+"lang": "sv",
+"title": "Permafrost",
+"poster": "/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
+"genres": [
+28,
+35
+],
+"how": "exact"
+},
+"Films|Proxies": {
+"tmdb": 1623160,
+"media": "movie",
+"lang": "es",
+"title": "プロクシーズ",
+"poster": "/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+"genres": [
+9648,
+53,
+80
+],
+"how": "exact"
+},
+"TV|Always on Call": {
+"tmdb": 338930,
+"media": "tv",
+"lang": "no",
+"title": "Legevakta",
+"poster": "/oFoT6GRACWN9X6fFvtCys0ViDUl.jpg",
+"genres": [
+18
+],
+"how": "exact"
+},
+"TV|Toos: The Van der Valk Kidnapping": {
+"tmdb": 302837,
+"media": "tv",
+"lang": "nl",
+"title": "Toos: De van der valk ontvoering",
+"poster": "/yTn41duVqEmiBimV3itSyOpUPnU.jpg",
+"genres": [
+18,
+80
+],
+"how": "exact"
+},
+"Films|Boundless": {
+"tmdb": 1078249,
+"media": "movie",
+"lang": "da",
+"title": "特捜部Q　吊るされた少女",
+"poster": "/3GBvlNiiKyNTph25cosMExP7vJX.jpg",
+"genres": [
+53,
+80
+],
+"how": "exact"
+},
+"Films|Little Ghost Laban, Back Again": null,
+"Films|The Arctic Convoy": {
+"tmdb": 983044,
+"media": "movie",
+"lang": "no",
+"title": "Konvoi",
+"poster": "/ti2faZXJnTqjbX68uFLo4Di4xhx.jpg",
+"genres": [
+10752,
+18
+],
+"how": "exact"
+},
+"Films|Who Are You, Mama Moo?": {
+"tmdb": 1135710,
+"media": "movie",
+"lang": "sv",
+"title": "Vem är du, Mamma Mu?",
+"poster": "/sZb8KzZl2lUZMEwDKGTFQo33o8O.jpg",
+"genres": [
+16,
+10751
+],
+"how": "exact"
+},
+"Films|Force 10 from Navarone": {
+"tmdb": 17339,
+"media": "movie",
+"lang": "en",
+"title": "ナバロンの嵐",
+"poster": "/8JWKEthHzNiIw42RW7EXNnudXJ8.jpg",
+"genres": [
+18,
+12,
+10752
+],
+"how": "exact"
+},
+"Films|The Food Club – Home Again": null,
+"Films|7 Dogs": {
+"tmdb": 1316427,
+"media": "movie",
+"lang": "ar",
+"title": "7 كلاب",
+"poster": "/sqtFKaktHBb52pR3jygsjDAPJ1o.jpg",
+"genres": [
+28,
+35
+],
+"how": "exact"
+},
+"TV|All The Love Our Hearts Carry": {
+"tmdb": 233732,
+"media": "tv",
+"lang": "ur",
+"title": "Jo Bachay Hain Sang Samait Lo",
+"poster": "/4s67urgzQmFGt1h09m9slwLzdyc.jpg",
+"genres": [
+18,
+9648
+],
+"how": "exact"
+},
+"TV|Love is Blind: South Africa": {
+"tmdb": 334629,
+"media": "tv",
+"lang": "en",
+"title": "Love Is Blind: South Africa",
+"poster": "/5vxweLB8xLb6QaQ2IUgH48gXOD4.jpg",
+"genres": [
+10764
+],
+"how": "exact"
+},
+"Films|Checkout! - The Movie": {
+"tmdb": 1568027,
+"media": "movie",
+"lang": "he",
+"title": "קופה ראשית: הסרט",
+"poster": "/5fFgTGCuL9hcGNN5dhVzF37C75l.jpg",
+"genres": [
+35
+],
+"how": "exact"
+},
+"Films|The Child": {
+"tmdb": 133183,
+"media": "movie",
+"lang": "de",
+"title": "The Child",
+"poster": "/pFY8zdfVRcINYfzrqI1YagKRZIP.jpg",
+"genres": [
+53
+],
+"how": "exact"
+},
+"TV|The December Breeze": {
+"tmdb": 340516,
+"media": "tv",
+"lang": "es",
+"title": "En diciembre llegaban las brisas",
+"poster": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+"genres": [
+18
+],
+"how": "exact"
 }
 }
