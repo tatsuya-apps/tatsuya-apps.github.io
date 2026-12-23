@@ -144557,5 +144557,338 @@
 18
 ],
 "how": "exact"
+},
+"Films|AnyMart": {
+"tmdb": 1616908,
+"media": "movie",
+"lang": "ja",
+"title": "チルド",
+"poster": "/7FJ4jD5R9Y7BgYIvd4RG3N8ZpkX.jpg",
+"genres": [
+27,
+35
+],
+"how": "exact"
+},
+"Films|EVANGELION:1.11 You Are (Not) Alone.": {
+"tmdb": 15137,
+"media": "movie",
+"lang": "ja",
+"title": "ヱヴァンゲリヲン新劇場版：序",
+"poster": "/xzYLUve9n4Q3oSntwunNfU1D2s1.jpg",
+"genres": [
+16,
+878,
+28,
+18
+],
+"how": "fuzzy"
+},
+"Films|EVANGELION:3.0+1.01 Thrice Upon a Time": {
+"tmdb": 283566,
+"media": "movie",
+"lang": "ja",
+"title": "シン・エヴァンゲリオン劇場版:||",
+"poster": "/m4pgO8iyafIrbjN1hJ7hAOsQfjo.jpg",
+"genres": [
+16,
+28,
+878,
+18
+],
+"how": "fuzzy"
+},
+"Films|Frontline - Yokohama Bay": {
+"tmdb": 1406357,
+"media": "movie",
+"lang": "ja",
+"title": "フロントライン",
+"poster": "/7EpPUA0spntsJrO01OfTkplEl5Q.jpg",
+"genres": [
+18
+],
+"how": "exact"
+},
+"TV|Lucky Seven": {
+"tmdb": 44727,
+"media": "tv",
+"lang": "ja",
+"title": "ラッキーセブン",
+"poster": "/mPnBkzmndJRsSz9LxTJaxifoaCU.jpg",
+"genres": [
+35,
+10759
+],
+"how": "exact"
+},
+"TV|Quiztopia": {
+"tmdb": 283220,
+"media": "tv",
+"lang": "ja",
+"title": "国民クイズ",
+"poster": "/6YEFGkfyDTmqJkzM06A95cBoWoT.jpg",
+"genres": [
+18
+],
+"how": "exact"
+},
+"TV|Scream": null,
+"Films|A Deadly Affair: The Pamela Smart Story": {
+"tmdb": 1831555,
+"media": "movie",
+"lang": "en",
+"title": "A Deadly Affair: The Pamela Smart Story",
+"poster": "/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
+"genres": [
+99
+],
+"how": "exact"
+},
+"Films|Give Me Some Sugah": {
+"tmdb": 1559982,
+"media": "movie",
+"lang": "en",
+"title": "Give Me Some Sugah",
+"poster": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+"genres": [
+18
+],
+"how": "exact"
+},
+"TV|Bebefinn Play Time": null,
+"TV|Eastbound & Down": {
+"tmdb": 8624,
+"media": "tv",
+"lang": "en",
+"title": "Eastbound & Down",
+"poster": "/z8urEcscCYugJzu5jGwcVdZAGOw.jpg",
+"genres": [
+35,
+18
+],
+"how": "exact"
+},
+"TV|Raising The Cannons": {
+"tmdb": 342511,
+"media": "tv",
+"lang": "en",
+"title": "Raising the Cannons",
+"poster": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+"genres": [
+10764
+],
+"how": "exact"
+},
+"TV|WWE Raw: John Cena Classic": null,
+"TV|Sunshine Girls": {
+"tmdb": 331822,
+"media": "tv",
+"lang": "en",
+"title": "Sunshine Girls",
+"poster": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
+"genres": [
+18,
+35,
+10762,
+10751
+],
+"how": "exact"
+},
+"Films|Chor Nikal Ke Bhaga 2": {
+"tmdb": 1417487,
+"media": "movie",
+"lang": "hi",
+"title": "चोर निकल के भागा २",
+"poster": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+"genres": [
+28,
+18
+],
+"how": "exact"
+},
+"Films|ENE Repeat": {
+"tmdb": 1505644,
+"media": "movie",
+"lang": "te",
+"title": "ఈNఈ Repeat",
+"poster": "/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
+"genres": [
+35,
+18
+],
+"how": "exact"
+},
+"Films|O.M Operation Mole": {
+"tmdb": 1384528,
+"media": "movie",
+"lang": "ta",
+"title": "ஓ.ம்: ஆபரேஷன் மோல்",
+"poster": "/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+"genres": [
+80,
+28,
+53
+],
+"how": "exact"
+},
+"Films|Udta Teer": {
+"tmdb": 1375156,
+"media": "movie",
+"lang": "hi",
+"title": "उड़ता तीर",
+"poster": "/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+"genres": [
+35,
+28
+],
+"how": "exact"
+},
+"TV|Chiranjeevi’s Megaverse": {
+"tmdb": 340391,
+"media": "tv",
+"lang": "te",
+"title": "Chiranjeevi's Megaverse",
+"poster": "/lFflaQ1IRzf4nmHrp6M6voqFXQt.jpg",
+"genres": [
+10767
+],
+"how": "exact"
+},
+"TV|Unaccustomed Earth": {
+"tmdb": 289729,
+"media": "tv",
+"lang": "en",
+"title": "Unaccustomed Earth",
+"poster": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+"genres": [
+18
+],
+"how": "exact"
+},
+"Films|Confessions of a Shaman": {
+"tmdb": 1536008,
+"media": "movie",
+"lang": "th",
+"title": "คำสารภาพของหมอผี",
+"poster": "/eTcA1UKFhpKIyELXv4hOIUi8rX.jpg",
+"genres": [
+27,
+53
+],
+"how": "exact"
+},
+"Films|Kungfu (International Cut)": null,
+"Films|Perumahan Laddaland": {
+"tmdb": 1450470,
+"media": "movie",
+"lang": "id",
+"title": "Perumahan Laddaland",
+"poster": "/nQvMdF0bUEEM0jDzpWMUcaAkGsH.jpg",
+"genres": [
+18,
+27,
+9648
+],
+"how": "exact"
+},
+"TV|Keluarga Sharifah": null,
+"TV|Rogue Heroes": {
+"tmdb": 93870,
+"media": "tv",
+"lang": "en",
+"title": "SAS Rogue Heroes",
+"poster": "/Tc1mRuP5QrGaetGKcitZkhTU9g.jpg",
+"genres": [
+18,
+10768,
+10759
+],
+"how": "fuzzy"
+},
+"TV|McMafia": {
+"tmdb": 75666,
+"media": "tv",
+"lang": "en",
+"title": "マクマフィア",
+"poster": "/jdt7RFfVCGWrNnrxeQ0Us9kGhJu.jpg",
+"genres": [
+80,
+18
+],
+"how": "exact"
+},
+"Films|F*ck de Familie": {
+"tmdb": 1712700,
+"media": "movie",
+"lang": "nl",
+"title": "F*ck de Familie",
+"poster": "/ioN0E15yIsHdiyREGKW0dKu6vbf.jpg",
+"genres": [
+35
+],
+"how": "exact"
+},
+"Films|One Battle After Another": {
+"tmdb": 1054867,
+"media": "movie",
+"lang": "en",
+"title": "ワン・バトル・アフター・アナザー",
+"poster": "/6963S9BQk07eEk8r26eaHgw0RNY.jpg",
+"genres": [
+53,
+80,
+35
+],
+"how": "exact"
+},
+"Films|Another Disaster Holiday": {
+"tmdb": 1780021,
+"media": "movie",
+"lang": "en",
+"title": "Another Disaster Holiday",
+"poster": "/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
+"genres": [
+35
+],
+"how": "exact"
+},
+"Films|Ray Gunn": {
+"tmdb": 940009,
+"media": "movie",
+"lang": "en",
+"title": "レイ・ガン",
+"poster": "/15UtuuALdJ2Oo2Y7Ke2xwu78QJu.jpg",
+"genres": [
+16,
+878,
+80,
+9648
+],
+"how": "exact"
+},
+"TV|Grifters": {
+"tmdb": 336108,
+"media": "tv",
+"lang": "pt",
+"title": "Rauls",
+"poster": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+"genres": [
+18,
+80
+],
+"how": "exact"
+},
+"TV|Hide and See!": {
+"tmdb": 320759,
+"media": "tv",
+"lang": "tr",
+"title": "Sonra Gözler Görür",
+"poster": "/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+"genres": [
+18,
+9648,
+80
+],
+"how": "exact"
 }
 }
