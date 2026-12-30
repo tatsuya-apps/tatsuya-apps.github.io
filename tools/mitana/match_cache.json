@@ -144890,5 +144890,294 @@
 80
 ],
 "how": "exact"
+},
+"Films|EVANGELION:2.22 You Can (Not) Advance.": {
+"tmdb": 22843,
+"media": "movie",
+"lang": "ja",
+"title": "ヱヴァンゲリヲン新劇場版：破",
+"poster": "/7o2JoenPNslllUBtJkrVZcLKzWE.jpg",
+"genres": [
+16,
+878,
+28,
+18
+],
+"how": "fuzzy"
+},
+"Films|Mission: Cross 2": {
+"tmdb": 1579433,
+"media": "movie",
+"lang": "ko",
+"title": "クロス・ミッション2",
+"poster": "/ym2DZMaUA9slGG18LGN7OfvbXeV.jpg",
+"genres": [
+28,
+35
+],
+"how": "exact"
+},
+"Films|Rental Family": {
+"tmdb": 1208348,
+"media": "movie",
+"lang": "en",
+"title": "レンタル・ファミリー",
+"poster": "/bipG6WAxeBz6vUcAm6A831KB4Hg.jpg",
+"genres": [
+35,
+18
+],
+"how": "exact"
+},
+"Films|THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH": {
+"tmdb": 1457866,
+"media": "movie",
+"lang": "en",
+"title": "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース",
+"poster": "/gEqfmochcRmyDQFThatTKQfH9GT.jpg",
+"genres": [
+35,
+80
+],
+"how": "exact"
+},
+"Films|The Supernatural Sweet Shop: The Movie": {
+"tmdb": 1300790,
+"media": "movie",
+"lang": "ja",
+"title": "ふしぎ駄菓子屋 銭天堂",
+"poster": "/1L9NOYp2igCW2RrYGTWSbVY1rPY.jpg",
+"genres": [
+14,
+9648
+],
+"how": "exact"
+},
+"TV|The Locked Room Murders": {
+"tmdb": 46084,
+"media": "tv",
+"lang": "ja",
+"title": "鍵のかかった部屋",
+"poster": "/b9ezrMveJz9Q477bKi1kUDJvXm5.jpg",
+"genres": [
+18,
+9648
+],
+"how": "exact"
+},
+"Films|One Last Shot": {
+"tmdb": 1607127,
+"media": "movie",
+"lang": "en",
+"title": "One Last Shot",
+"poster": "/wL1RU5mdM3P0wwXLPdVAqwhdJpm.jpg",
+"genres": [
+28,
+53
+],
+"how": "exact"
+},
+"TV|Gabriel Iglesias: Lone Star Fluffy": null,
+"TV|Goliath": {
+"tmdb": 67384,
+"media": "tv",
+"lang": "en",
+"title": "弁護士ビリー・マクブライド",
+"poster": "/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg",
+"genres": [
+80,
+18
+],
+"how": "exact"
+},
+"TV|Oz Pearlman: Magic of the Mind": null,
+"TV|KISS:End of the Road": {
+"tmdb": 346661,
+"media": "tv",
+"lang": "en",
+"title": "KISS: End of the Road",
+"poster": "/rnrms1ZSfb5Jxk12UbO4B4uvo0u.jpg",
+"genres": [
+99
+],
+"how": "exact"
+},
+"Films|Aakasam Lo Oka Tara": {
+"tmdb": 1322273,
+"media": "movie",
+"lang": "te",
+"title": "ఆకాశం లో ఒక తార",
+"poster": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+"genres": [
+18,
+10749
+],
+"how": "exact"
+},
+"Films|Adhure Hum Adhure Tum": {
+"tmdb": 1395907,
+"media": "movie",
+"lang": "hi",
+"title": "अधूरे हम अधूरे तुम",
+"poster": "/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg",
+"genres": [
+35,
+10749
+],
+"how": "exact"
+},
+"Films|Cosmic Samson": {
+"tmdb": 1179380,
+"media": "movie",
+"lang": "ml",
+"title": "കോസ്മിക് സാംസൺ",
+"poster": "/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
+"genres": [
+878,
+14,
+35,
+28
+],
+"how": "exact"
+},
+"Films|Hail Mary": {
+"tmdb": 32720,
+"media": "movie",
+"lang": "fr",
+"title": "ゴダールのマリア",
+"poster": "/jBLU7DuLIe8uVNkjpqhA3meeIMV.jpg",
+"genres": [
+18
+],
+"how": "exact"
+},
+"TV|Raat Abhi Baaki Hain": null,
+"TV|Purple Dahlia": {
+"tmdb": 297430,
+"media": "tv",
+"lang": "zh",
+"title": "紫色大丽花",
+"poster": "/ca6Jb9iBOJqt0w9EQV3mHBjuZc4.jpg",
+"genres": [
+18
+],
+"how": "exact"
+},
+"Films|The Best Pares on the Face of the Earth": {
+"tmdb": 1751826,
+"media": "movie",
+"lang": "tl",
+"title": "Ang Pinakamasarap na Pares sa Balat ng Lupa",
+"poster": "/gwzMGT9E9eZgNRUlIiP2na9Q9fX.jpg",
+"genres": [
+35
+],
+"how": "exact"
+},
+"Films|Alas Pati: Hutan Mati": {
+"tmdb": 525702,
+"media": "movie",
+"lang": "id",
+"title": "Alas Pati: Hutan Mati",
+"poster": "/2ajyJ3JJoxE4j7Mj3FyRMkfCcqQ.jpg",
+"genres": [
+27,
+12
+],
+"how": "exact"
+},
+"Films|Chelot": {
+"tmdb": 1601174,
+"media": "movie",
+"lang": "ms",
+"title": "Chelot",
+"poster": "/fsMRUhjtzdpvCCEz4wXa2htBawV.jpg",
+"genres": [
+28,
+80,
+53
+],
+"how": "exact"
+},
+"TV|Longing for Love": null,
+"TV|Fawlty Towers": {
+"tmdb": 2207,
+"media": "tv",
+"lang": "en",
+"title": "フォルティ・タワーズ",
+"poster": "/tvTYIjujN87dcKAmSLqcvAahykH.jpg",
+"genres": [
+35
+],
+"how": "exact"
+},
+"TV|Happy Valley": {
+"tmdb": 61244,
+"media": "tv",
+"lang": "en",
+"title": "ハッピー・バレー 復讐の町",
+"poster": "/xZK5iQSrn2mouZEk2PwyLPCwa4u.jpg",
+"genres": [
+80,
+18,
+9648
+],
+"how": "exact"
+},
+"TV|He Said, She Said: Till Death Do Us Part": {
+"tmdb": 339407,
+"media": "tv",
+"lang": "en",
+"title": "He Said, She Said: Till Death Do Us Part",
+"poster": "/steeGJML8VlognYJLS6KSnNvc9l.jpg",
+"genres": [
+99
+],
+"how": "exact"
+},
+"Films|Deal With It": {
+"tmdb": 790922,
+"media": "movie",
+"lang": "en",
+"title": "Deal with it",
+"poster": "/d49FrWTKO1SWmu75j1AX3yTSOy6.jpg",
+"genres": [
+80,
+99
+],
+"how": "exact"
+},
+"Films|National Lampoon's Christmas Vacation": {
+"tmdb": 5825,
+"media": "movie",
+"lang": "en",
+"title": "ナショナル・ランプーン クリスマス・バケーション",
+"poster": "/qLXJUNqwc95Hoxm0xQBB1Byzx5A.jpg",
+"genres": [
+35
+],
+"how": "exact"
+},
+"TV|Chasing Shadows": {
+"tmdb": 346145,
+"media": "tv",
+"lang": "ar",
+"title": "النصاب",
+"poster": "/2jGg93yyvWmqTrBpDnULJiHkVQQ.jpg",
+"genres": [
+18
+],
+"how": "exact"
+},
+"Films|March of the Jaguars": {
+"tmdb": 1487852,
+"media": "movie",
+"lang": "pt",
+"title": "パンタナールのジャガー",
+"poster": "/AhokH62aK8wJ8ZUIVbUVgzxEjxr.jpg",
+"genres": [
+99
+],
+"how": "exact"
 }
 }
